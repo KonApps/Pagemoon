@@ -21,6 +21,7 @@
 <li><a href="#without-account">Without an account</a></li>
 <li><a href="#with-account">What we store when you sign in</a></li>
 <li><a href="#never-collected">What we don’t collect</a></li>
+<li><a href="#words">Looking up and translating words</a></li>
 <li><a href="#ai">How the AI features use your text</a></li>
 <li><a href="#why">Why we use your data</a></li>
 <li><a href="#who">Who else handles it</a></li>
@@ -35,7 +36,7 @@
 </nav>
 <article>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated 17 December 2026</p>
+<p class="date">Last updated 18 December 2026</p>
 <p>This policy covers the Pagemoon app for Android and this website, both made by KonApps (“we”, “us”). KonApps decides how the data described here is used.</p>
 <p>Pagemoon isn’t released yet. The policy is written for the first public version, so some features it mentions may not be in the app you have today.</p>
 
@@ -45,7 +46,8 @@
 <li>Without an account, your reading data stays on your phone too.</li>
 <li>If you sign in, we store your progress, highlights and notes so you can move to a new phone.</li>
 <li>If you use the AI features, parts of the text you have already read are sent to our AI provider.</li>
-<li>There are no ads and no trackers, and we don’t sell your data.</li>
+<li>If you translate a word, it is translated on your phone. Google’s translation tool sends Google some usage data, never the text.</li>
+<li>There are no ads, we don’t track you across apps, and we don’t sell your data.</li>
 </ul>
 </div>
 
@@ -75,8 +77,22 @@
 </dl>
 
 <h2 id="never-collected">What we don’t collect</h2>
-<p>We don’t upload your EPUB or PDF files. Pagemoon contains no advertising, analytics or crash-reporting tools, and it doesn’t ask for your location or contacts. Quotes shown on the home-screen widget are chosen on your phone and stay there.</p>
+<p>We don’t upload your EPUB or PDF files. Pagemoon contains no advertising and no analytics or crash-reporting tools of its own (Google’s translation tool, <a href="#words">described below</a>, sends Google some usage data), and it doesn’t ask for your location or contacts. Quotes shown on the home-screen widget are chosen on your phone and stay there.</p>
 <p>Google Play may show us general figures about installs and crashes, depending on your phone’s settings. They don’t tell us who you are.</p>
+
+<h2 id="words">Looking up and translating words</h2>
+<p>Definitions of English words come from a dictionary inside the app. Looking a word up there sends nothing.</p>
+<p>Translations are made on your phone by Google’s ML Kit. The word and its translation aren’t sent to us or to Google. Before a language can be used, the app downloads it (about 30 MB for one language) from Google, and only after you agree.</p>
+<p>When translation is used, ML Kit sends Google data for diagnostics and usage statistics:</p>
+<ul>
+<li>your phone’s make, model, system version and hardware features for machine learning;</li>
+<li>the app’s package name and version;</li>
+<li>identifiers for this installation of the app or for the device;</li>
+<li>the two languages chosen, and the size of what went in and came out, never the text itself;</li>
+<li>which actions ran (such as a download or a translation), how long they took, and any error codes.</li>
+</ul>
+<p>Google says <a href="https://developers.google.com/ml-kit/android-data-disclosure">this data is encrypted on the way and not passed to third parties</a>. ML Kit has no switch to turn it off, so if you don’t want it sent, don’t use translation. Definitions and the rest of the app work without it.</p>
+<p>For a book that isn’t in English, you can also tap “Look up on Wiktionary”. That opens the word’s page in your browser, so Wikimedia receives the word, as with any web page you visit.</p>
 
 <h2 id="ai">How the AI features use your text</h2>
 <p>AI features need an account. They run when you ask a question and, with Pro, when a chapter summary, quiz, character card or map detail is made for a book you are reading.</p>
@@ -103,7 +119,7 @@
 <dt>Supabase</dt>
 <dd>Stores accounts and synced data, and runs our server. <a href="https://supabase.com/privacy">Supabase’s privacy policy</a></dd>
 <dt>Google</dt>
-<dd>Provides sign-in, the app store and payments. <a href="https://policies.google.com/privacy">Google’s privacy policy</a></dd>
+<dd>Provides sign-in, the app store, payments and the translation tool on your phone. <a href="https://policies.google.com/privacy">Google’s privacy policy</a></dd>
 <dt>Anthropic</dt>
 <dd>Provides the AI model, only when an AI feature runs. <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a></dd>
 <dt>RevenueCat</dt>
