@@ -78,8 +78,9 @@
 </dl>
 
 <h2 id="never-collected">What we don’t collect</h2>
-<p>We don’t upload your EPUB or PDF files. Pagemoon contains no advertising and no analytics or crash-reporting tools of its own (Google’s translation tool, <a href="#words">described below</a>, sends Google some usage data), and it doesn’t ask for your location or contacts. Quotes shown on the home-screen widget are chosen on your phone and stay there.</p>
-<p>Google Play may show us general figures about installs and crashes, depending on your phone’s settings. They don’t tell us who you are.</p>
+<p>We don’t upload your EPUB or PDF files. Pagemoon contains no advertising and no usage analytics, and it doesn’t ask for your location, contacts or microphone (ambient reading sounds are bundled inside the app and play locally). Quotes shown on the home-screen widget are chosen on your phone and stay there.</p>
+<p>When the app crashes unexpectedly, it sends a crash report to Sentry containing the technical stack trace, app version, device model and Android version so we can fix the bug. We disable tracing, session replay and automatic session tracking, and strip user identifiers, navigation breadcrumbs and book data before anything is sent. Google’s translation tool (<a href="#words">described below</a>) sends Google separate usage data when you translate a word.</p>
+<p>Google Play may also show us general figures about installs and crashes, depending on your phone’s settings. They don’t tell us who you are.</p>
 
 <h2 id="words">Looking up and translating words</h2>
 <p>Definitions of English words come from a dictionary inside the app. Looking a word up there sends nothing.</p>
@@ -115,7 +116,7 @@
 <h2 id="why">Why we use your data</h2>
 <ul>
 <li>To provide what you asked for: backup and sync, reading with friends, AI features and Pro. This is needed to carry out our agreement with you.</li>
-<li>To keep accounts safe and prevent abuse of the service. This is our legitimate interest.</li>
+<li>To keep accounts safe, fix crashes and prevent abuse of the service. This is our legitimate interest.</li>
 <li>To meet legal duties, such as answering a valid legal request.</li>
 </ul>
 <p>We don’t use your data for advertising or to make automated decisions with legal effects on you.</p>
@@ -133,6 +134,8 @@
 <dd>Provides the AI model, only when an AI feature runs. <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a></dd>
 <dt>RevenueCat</dt>
 <dd>Checks Pro subscriptions. It receives an account ID, your purchase history and basic device information. <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a></dd>
+<dt>Sentry</dt>
+<dd>Receives crash reports when the app crashes (stack trace, app version, device model and Android version), with user identifiers and book data stripped. No analytics, tracing or session replay. <a href="https://sentry.io/privacy/">Sentry’s privacy policy</a></dd>
 </dl>
 <p>These companies may process data outside your country. We may also share data if the law requires it.</p>
 
