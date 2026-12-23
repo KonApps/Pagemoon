@@ -16,4 +16,6 @@ Plain HTML and one stylesheet, with no build step: edit a page, push to `main`, 
 - `404.html` uses full `/Pagemoon/` paths. Change them if the site moves to its own domain.
 - The app links to `/terms/` and `/privacy/`, so keep those addresses working.
 
+The look follows the app. `assets/site.css` holds the styles, `assets/books.css` the colours of each book on the home page, and `assets/journey.js` draws the moving scene from the pictures in `assets/journey/`.
+
 Fonts: Newsreader and Instrument Sans, SIL Open Font License 1.1 (licence texts in `assets/fonts/`).

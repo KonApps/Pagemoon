@@ -1,0 +1,15 @@
+/* The palette of each book, as the app has it. */
+:root:has([value=treasure]:checked){--paper:#c3b6b9;--surface:#ddcfd2;--ink:#2d1d20;--active:#46292f;--on-active:#ffffff}
+:root:has([value=crime]:checked){--paper:#b9b9b8;--surface:#d4d4d3;--ink:#252525;--active:#383837;--on-active:#ffffff}
+:root:has([value=frankenstein]:checked){--paper:#b7b9bc;--surface:#ccd4db;--ink:#1d252d;--active:#293846;--on-active:#ffffff}
+:root:has([value=moon]:checked){--paper:#b5b8bf;--surface:#cfccdb;--ink:#1f1d2d;--active:#2e2946;--on-active:#ffffff}
+:root:has([value=pride]:checked){--paper:#97aeaf;--surface:#b6cccc;--ink:#1c2d2e;--active:#294547;--on-active:#ffffff}
+:root:has([value=korosko]:checked){--paper:#ddc7b9;--surface:#e9e3df;--ink:#2d231d;--active:#463529;--on-active:#ffffff}
+@media (prefers-color-scheme:dark){
+:root:has([value=treasure]:checked){--paper:#29191c;--surface:#402d31;--ink:#f1e9eb;--active:#e5c0c8;--on-active:#111518}
+:root:has([value=crime]:checked){--paper:#212120;--surface:#363636;--ink:#ededed;--active:#d3d3d2;--on-active:#111518}
+:root:has([value=frankenstein]:checked){--paper:#182028;--surface:#2d3640;--ink:#e9edf1;--active:#c0d2e5;--on-active:#111518}
+:root:has([value=moon]:checked){--paper:#1b1828;--surface:#302d40;--ink:#eae9f1;--active:#c6c0e5;--on-active:#111518}
+:root:has([value=pride]:checked){--paper:#162525;--surface:#2a3c3d;--ink:#e9f1f1;--active:#bfe4e5;--on-active:#111518}
+:root:has([value=korosko]:checked){--paper:#2c211a;--surface:#43372f;--ink:#f1ece9;--active:#e5cfc0;--on-active:#111518}
+}

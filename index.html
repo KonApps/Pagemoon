@@ -4,42 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagemoon: read your own EPUBs, one page at a time</title>
-<meta name="description" content="A calm reader for Android that counts your pages, keeps your streak and leaves your book files on your phone.">
-<meta name="theme-color" content="#f0ebdf" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121827" media="(prefers-color-scheme: dark)">
+<meta name="description" content="A calm reader for Android that counts your pages, turns each book into a journey and leaves your book files on your phone.">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/books.css">
+<script src="assets/journey.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
 <a class="logo" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.16513 5.4968C3.70535 6.79105 3.45455 8.1844 3.45455 9.63636C3.45455 15.9639 8.20807 21.1801 14.3388 21.9112C13.5878 22.0877 12.8049 22.1818 12 22.1818C6.37673 22.1818 1.81818 17.6233 1.81818 12C1.81818 9.52742 2.69945 7.26065 4.16513 5.4968ZM8.68713 2.36932C6.80447 4.21694 5.63636 6.79014 5.63636 9.63636C5.63636 15.2596 10.1949 19.8182 15.8182 19.8182C16.9779 19.8182 18.0922 19.6238 19.1307 19.2667C18.4016 19.9823 17.5657 20.5892 16.6484 21.0607C16.3742 21.0804 16.0974 21.0909 15.8182 21.0909C9.492 21.0909 4.36364 15.9625 4.36364 9.63636C4.36364 7.50629 4.94567 5.5124 5.95844 3.80396C6.78196 3.19593 7.70015 2.70876 8.68713 2.36932ZM12 1.81818C12.8501 1.81818 13.6758 1.92301 14.4652 2.11932C10.8931 2.75797 8.18182 5.88062 8.18182 9.63636C8.18182 13.8538 11.6007 17.2727 15.8182 17.2727C18.3259 17.2727 20.551 16.0637 21.9432 14.1971C21.6663 15.4557 21.1571 16.6268 20.462 17.6633C19.0963 18.4551 17.5104 18.9091 15.8182 18.9091C10.697 18.9091 6.54545 14.7576 6.54545 9.63636C6.54545 6.40429 8.19935 3.55892 10.7067 1.89915C11.1302 1.84546 11.5619 1.81818 12 1.81818Z"/></svg>pagemoon</a>
+<nav aria-label="Main"><a href="#plans">Plans</a><a href="privacy/">Privacy</a></nav>
 </header>
-<main id="main" class="wrap hero">
-<div>
+<main id="main">
+<div class="wrap hero">
 <h1>Read your own EPUBs, one page at a time.</h1>
-<p>Pagemoon is a calm reader for the books you already have. Set a small daily goal and it counts the pages for you, keeps your streak, and maps your way through each book.</p>
-<p>It opens EPUBs and PDFs without copy protection, and comes with public-domain classics. Your book files stay on your phone.</p>
+<p>Pagemoon is a calm reader for Android. It opens the EPUBs and PDFs you already have, counts your pages for you and turns every book into a journey.</p>
 </div>
-<div class="screen">
-<picture>
-<source srcset="assets/today-dark.webp" media="(prefers-color-scheme: dark)">
-<img src="assets/today-light.webp" width="720" height="1600" alt="The Today screen in Pagemoon: 12 nights in a row, Crime and Punishment at page 58 of 641, six pages to go today, and a Continue reading button.">
-</picture>
+<fieldset class="shelf">
+<legend>The app takes its colours from the book you’re reading. Pick one.</legend>
+<div class="books">
+<label class="book" style="--board:#5a2836">
+<input type="radio" name="book" value="treasure" data-world="sea" data-place="the sea" checked>
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M65 126A24 24 0 1 0 113 126A24 24 0 1 0 65 126Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M23 149.41L25 149.54L27 149.8L29 150.18L31 150.66L33 151.22L35 151.82L37 152.43L39 153.01L41 153.54L43 153.99L45 154.33L47 154.53L49 154.6L51 154.52L53 154.31L55 153.97L57 153.52L59 152.98L61 152.4L63 151.79L65 151.19L67 150.63L69 150.16L71 149.78L73 149.53L75 149.41L77 149.43L79 149.6L81 149.9L83 150.31L85 150.82L87 151.39L89 152L91 152.61L93 153.18L95 153.69L97 154.1L99 154.4L101 154.57L103 154.59L105 154.47L107 154.22L109 153.84L111 153.37L113 152.81L115 152.21L117 151.6L119 151.02L121 150.48L123 150.03L125 149.69L127 149.48L129 149.4L131 149.47L133 149.67L135 150.01L137 150.46L139 150.99L141 151.57L143 152.18L145 152.78L147 153.34L149 153.82L151 154.2L153 154.46L155 154.59M27 159.74L29 160.3L31 160.79L33 161.18L35 161.45L37 161.59L39 161.58L41 161.43L43 161.14L45 160.74L47 160.25L49 159.68L51 159.08L53 158.47L55 157.89L57 157.37L59 156.94L61 156.63L63 156.45L65 156.4L67 156.5L69 156.74L71 157.1L73 157.57L75 158.12L77 158.71L79 159.32L81 159.91L83 160.46L85 160.92L87 161.27L89 161.51L91 161.6L93 161.55L95 161.36L97 161.04L99 160.6L101 160.08L103 159.5L105 158.89L107 158.29L109 157.73L111 157.23L113 156.84L115 156.56L117 156.42L119 156.42L121 156.56L123 156.84L125 157.23L127 157.72L129 158.29L131 158.89L133 159.5L135 160.08L137 160.6L139 161.04L141 161.36L143 161.55L145 161.6L147 161.51L149 161.28L151 160.92M31 168.3L33 167.95L35 167.49L37 166.95L39 166.36L41 165.75L43 165.16L45 164.61L47 164.13L49 163.76L51 163.52L53 163.41L55 163.44L57 163.61L59 163.92L61 164.34L63 164.85L65 165.42L67 166.03L69 166.64L71 167.21L73 167.71L75 168.12L77 168.41L79 168.57L81 168.59L83 168.47L85 168.2L87 167.82L89 167.34L91 166.78L93 166.18L95 165.57L97 164.99L99 164.46L101 164.01L103 163.68L105 163.47L107 163.4L109 163.47L111 163.69L113 164.03L115 164.48L117 165.01L119 165.6L121 166.21L123 166.81L125 167.36L127 167.84L129 168.22L131 168.47L133 168.59L135 168.57L137 168.4L139 168.1L141 167.69L143 167.18L145 166.61L147 166M35 171.35L37 170.93L39 170.62L41 170.44L43 170.4L45 170.51L47 170.76L49 171.12L51 171.6L53 172.14L55 172.74L57 173.35L59 173.94L61 174.48L63 174.94L65 175.29L67 175.51L69 175.6L71 175.54L73 175.34L75 175.02L77 174.58L79 174.06L81 173.47L83 172.86L85 172.26L87 171.7L89 171.21L91 170.82L93 170.55L95 170.41L97 170.42L99 170.57L101 170.85L103 171.25L105 171.75L107 172.32L109 172.92L111 173.53L113 174.11L115 174.63L117 175.05L119 175.37L121 175.55L123 175.6L125 175.5L127 175.26L129 174.9L131 174.43L133 173.89L135 173.29L137 172.68L139 172.09L141 171.55L143 171.08M39 178.36L41 178.88L43 179.45L45 180.06L47 180.67L49 181.23L51 181.73L53 182.14L55 182.42L57 182.58L59 182.59L61 182.46L63 182.19L65 181.8L67 181.31L69 180.75L71 180.15L73 179.54L75 178.96L77 178.43L79 177.99L81 177.66L83 177.46L85 177.4L87 177.48L89 177.7L91 178.05L93 178.51L95 179.04L97 179.63L99 180.24L101 180.84L103 181.39L105 181.86L107 182.23L109 182.48L111 182.59L113 182.56L115 182.39L117 182.09L119 181.67L121 181.15L123 180.58L125 179.97L127 179.37L129 178.8L131 178.29L133 177.88L135 177.59L137 177.43L139 177.41M43 189.3L45 189.52L47 189.6L49 189.54L51 189.33L53 189L55 188.56L57 188.03L59 187.44L61 186.83L63 186.23L65 185.67L67 185.19L69 184.8L71 184.54L73 184.41L75 184.43L77 184.58L79 184.87L81 185.28L83 185.78L85 186.35L87 186.95L89 187.56L91 188.14L93 188.65L95 189.07L97 189.38L99 189.56L101 189.6L103 189.49L105 189.25L107 188.88L109 188.41L111 187.86L113 187.26L115 186.65L117 186.06L119 185.52L121 185.06L123 184.71L125 184.49L127 184.4L129 184.46L131 184.65L133 184.98L135 185.42M47 194.73L49 194.12L51 193.51L53 192.93L55 192.41L57 191.97L59 191.65L61 191.46L63 191.4L65 191.49L67 191.72L69 192.07L71 192.53L73 193.07L75 193.66L77 194.27L79 194.87L81 195.42L83 195.88L85 196.25L87 196.49L89 196.6L91 196.56L93 196.38L95 196.07L97 195.64L99 195.13L101 194.55L103 193.94L105 193.34L107 192.77L109 192.27L111 191.86L113 191.58L115 191.42L117 191.41L119 191.54L121 191.81L123 192.2L125 192.68L127 193.24L129 193.84L131 194.45M51 198.41L53 198.43L55 198.59L57 198.89L59 199.3L61 199.81L63 200.38L65 200.98L67 201.59L69 202.16L71 202.67L73 203.09L75 203.39L77 203.56L79 203.59L81 203.48L83 203.23L85 202.86L87 202.38L89 201.83L91 201.23L93 200.62L95 200.03L97 199.5L99 199.04L101 198.7L103 198.48L105 198.4L107 198.46L109 198.67L111 199L113 199.44L115 199.97L117 200.55L119 201.16L121 201.76L123 202.32L125 202.81L127 203.19" fill="none" stroke="currentColor" stroke-width="0.9"/></svg><span class="on-cover"><b>Treasure Island</b><i>Robert Louis Stevenson</i></span></span>
+</label>
+<label class="book" style="--board:#2f2f2e">
+<input type="radio" name="book" value="crime" data-world="city" data-place="the city">
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M103 94A58 56 0 0 0 103 206" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M103 94A52.6 56 0 0 0 103 206M103 94A47.2 56 0 0 0 103 206M103 94A41.8 56 0 0 0 103 206M103 94A36.4 56 0 0 0 103 206M103 94A31 56 0 0 0 103 206M103 94A25.6 56 0 0 0 103 206M103 94A20.2 56 0 0 0 103 206M103 94A14.8 56 0 0 0 103 206" fill="none" stroke="currentColor" stroke-width="1"/><path d="M126.4 120A1.6 1.6 0 1 0 129.6 120A1.6 1.6 0 1 0 126.4 120ZM138 150A1 1 0 1 0 140 150A1 1 0 1 0 138 150ZM120.4 171A1.6 1.6 0 1 0 123.6 171A1.6 1.6 0 1 0 120.4 171ZM132 190A1 1 0 1 0 134 190A1 1 0 1 0 132 190Z" fill="currentColor"/></svg><span class="on-cover"><b>Crime and Punishment</b><i>Fyodor Dostoevsky</i></span></span>
+</label>
+<label class="book" style="--board:#2b3e55">
+<input type="radio" name="book" value="frankenstein" data-world="mountain" data-place="the mountains">
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M89 92L119.53 199.31L37.08 124.15L146.75 144.65L42.72 184.95L109.95 95.92L99.66 207.01L49.93 107.14L144.79 165.87L33.21 165.87L128.07 107.14L78.34 207.01L68.05 95.92L135.28 184.95L31.25 144.65L140.92 124.15L58.47 199.31Z" fill="none" stroke="currentColor" stroke-width="0.8"/><path d="M27 150A62 62 0 1 0 151 150A62 62 0 1 0 27 150Z" fill="none" stroke="currentColor" stroke-width="0.8"/></svg><span class="on-cover"><b>Frankenstein</b><i>Mary Shelley</i></span></span>
+</label>
+<label class="book" style="--board:#3c3456">
+<input type="radio" name="book" value="moon" data-world="space" data-place="space">
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M69.58 160.33A22 9.24 -28 1 0 108.42 139.67A22 9.24 -28 1 0 69.58 160.33ZM57.21 166.9A36 15.12 -28 1 0 120.79 133.1A36 15.12 -28 1 0 57.21 166.9ZM44.85 173.47A50 21 -28 1 0 133.15 126.53A50 21 -28 1 0 44.85 173.47ZM32.49 180.05A64 26.88 -28 1 0 145.51 119.95A64 26.88 -28 1 0 32.49 180.05Z" fill="none" stroke="currentColor" stroke-width="0.9"/><path d="M78 150A11 11 0 1 0 100 150A11 11 0 1 0 78 150ZM66.86 156.92A2.4 2.4 0 1 0 71.66 156.92A2.4 2.4 0 1 0 66.86 156.92ZM114.31 145.63A3.6 3.6 0 1 0 121.51 145.63A3.6 3.6 0 1 0 114.31 145.63ZM52.7 179.6A3 3 0 1 0 58.7 179.6A3 3 0 1 0 52.7 179.6ZM111.26 112.51A4.4 4.4 0 1 0 120.06 112.51A4.4 4.4 0 1 0 111.26 112.51Z" fill="currentColor"/></svg><span class="on-cover"><b>Round the Moon</b><i>Jules Verne</i></span></span>
+</label>
+<label class="book" style="--board:#28474a">
+<input type="radio" name="book" value="pride" data-world="forest" data-place="the forest">
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M35 150A54 30 0 1 0 143 150A54 30 0 1 0 35 150ZM35.82 140.62A54 30 10 1 0 142.18 159.38A54 30 10 1 0 35.82 140.62ZM38.26 131.53A54 30 20 1 0 139.74 168.47A54 30 20 1 0 38.26 131.53ZM42.23 123A54 30 30 1 0 135.77 177A54 30 30 1 0 42.23 123ZM47.63 115.29A54 30 40 1 0 130.37 184.71A54 30 40 1 0 47.63 115.29ZM54.29 108.63A54 30 50 1 0 123.71 191.37A54 30 50 1 0 54.29 108.63ZM62 103.23A54 30 60 1 0 116 196.77A54 30 60 1 0 62 103.23ZM70.53 99.26A54 30 70 1 0 107.47 200.74A54 30 70 1 0 70.53 99.26ZM79.62 96.82A54 30 80 1 0 98.38 203.18A54 30 80 1 0 79.62 96.82ZM89 96A54 30 90 1 0 89 204A54 30 90 1 0 89 96ZM98.38 96.82A54 30 100 1 0 79.62 203.18A54 30 100 1 0 98.38 96.82ZM107.47 99.26A54 30 110 1 0 70.53 200.74A54 30 110 1 0 107.47 99.26ZM116 103.23A54 30 120 1 0 62 196.77A54 30 120 1 0 116 103.23ZM123.71 108.63A54 30 130 1 0 54.29 191.37A54 30 130 1 0 123.71 108.63ZM130.37 115.29A54 30 140 1 0 47.63 184.71A54 30 140 1 0 130.37 115.29ZM135.77 123A54 30 150 1 0 42.23 177A54 30 150 1 0 135.77 123ZM139.74 131.53A54 30 160 1 0 38.26 168.47A54 30 160 1 0 139.74 131.53ZM142.18 140.62A54 30 170 1 0 35.82 159.38A54 30 170 1 0 142.18 140.62Z" fill="none" stroke="currentColor" stroke-width="0.7"/><path d="M29 150A60 60 0 1 0 149 150A60 60 0 1 0 29 150Z" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="0.5 5" stroke-linecap="round"/></svg><span class="on-cover"><b>Pride and Prejudice</b><i>Jane Austen</i></span></span>
+</label>
+<label class="book" style="--board:#74402f">
+<input type="radio" name="book" value="korosko" data-world="desert" data-place="the desert">
+<span class="cover"><svg viewBox="0 0 178 252" aria-hidden="true"><path d="M63 190L17 190M63.08 187.96L35.17 185.76M63.32 185.93L27.76 180.3M63.72 183.93L36.49 177.39M64.27 181.97L20.52 167.75M64.98 180.05L39.11 169.34M65.83 178.2L33.76 161.85M66.83 176.42L42.96 161.79M67.97 174.72L30.75 147.68M69.23 173.11L47.94 154.93M70.62 171.62L45.16 146.16M72.11 170.23L53.93 148.94M73.72 168.97L46.68 131.75M75.42 167.83L60.79 143.96M77.2 166.83L60.85 134.76M79.05 165.98L68.34 140.11M80.97 165.27L66.75 121.52M82.93 164.72L76.39 137.49M84.93 164.32L79.3 128.76M86.96 164.08L84.76 136.17M89 164L89 118M91.04 164.08L93.24 136.17M93.07 164.32L98.7 128.76M95.07 164.72L101.61 137.49M97.03 165.27L111.25 121.52M98.95 165.98L109.66 140.11M100.8 166.83L117.15 134.76M102.58 167.83L117.21 143.96M104.28 168.97L131.32 131.75M105.89 170.23L124.07 148.94M107.38 171.62L132.84 146.16M108.77 173.11L130.06 154.93M110.03 174.72L147.25 147.68M111.17 176.42L135.04 161.79M112.17 178.2L144.24 161.85M113.02 180.05L138.89 169.34M113.73 181.97L157.48 167.75M114.28 183.93L141.51 177.39M114.68 185.93L150.24 180.3M114.92 187.96L142.83 185.76M115 190L161 190" fill="none" stroke="currentColor" stroke-width="0.9"/><path d="M68 190A21 21 0 0 1 110 190Z" fill="currentColor"/><path d="M28 194H150M40 199H138M54 204H124" fill="none" stroke="currentColor" stroke-width="0.8"/></svg><span class="on-cover"><b>The Tragedy of the Korosko</b><i>Arthur Conan Doyle</i></span></span>
+</label>
 </div>
-</main>
+</fieldset>
+<div class="scene">
+<canvas width="600" height="350" role="img" aria-label="Pixel-art scene: characters from the chosen book travel through its landscape."></canvas>
+<button class="pause" type="button" hidden>Pause</button>
+</div>
+<section class="wrap under">
+<h2>Every chapter is a stop.</h2>
+<p>While you read, the characters you’ve met travel on. Finish a chapter and they reach the next stop, where new ones get on. <span id="place">Treasure Island crosses the sea.</span> You can change the landscape of any book.</p>
+</section>
+<section class="wrap reading">
+<dl>
+<div>
+<dt>A goal you can keep</dt>
+<dd>Choose a few pages or minutes a day. Pagemoon counts them as you read and keeps your streak, with a freeze for the nights that get away.</dd>
+</div>
+<div>
+<dt>Your files stay yours</dt>
+<dd>Your books never leave your phone. It opens EPUBs and PDFs without copy protection, and public-domain classics are included. You can read without an account.</dd>
+</div>
+<div>
+<dt>Ask without spoilers</dt>
+<dd>Lost track of who someone is? Ask about the book. Answers use only the part you’ve already read.</dd>
+</div>
+</dl>
+</section>
 <section class="wrap plans" aria-labelledby="plans">
 <h2 id="plans">Free to read. Pro if you want more.</h2>
 <p>Reading, goals, streaks, highlights, notes and the classics are free. Pro adds more AI questions, chapter summaries, the characters of your own books on the journey, and detailed reading charts.</p>
+<div class="sheet">
 <div class="prices">
 <div><h3>Free</h3><p class="price">$0</p><p>No account needed to read</p></div>
-<div><h3>Weekly</h3><p class="price">$2.49</p><p>Billed every week</p></div>
-<div><h3>Monthly</h3><p class="price">$5.99</p><p>Billed every month</p></div>
-<div><h3>Yearly</h3><p class="price">$39.99</p><p>Billed once a year, about $3.33 a month</p></div>
+<div><h3>Pro, weekly</h3><p class="price">$2.49</p><p>Billed every week</p></div>
+<div><h3>Pro, monthly</h3><p class="price">$5.99</p><p>Billed every month</p></div>
+<div><h3>Pro, yearly</h3><p class="price">$39.99</p><p>About $3.33 a month, billed yearly</p></div>
 </div>
-<p class="fine">Prices are in US dollars. Google Play shows the price for your country before you buy. Subscriptions renew automatically until you cancel in Google Play.</p>
-<h3 id="limits">What each plan includes</h3>
-<table aria-labelledby="limits">
+<table>
+<caption id="limits">What each plan includes</caption>
 <thead><tr><th scope="col">AI feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
 <tbody>
 <tr><th scope="row">Questions about your book</th><td>1 a day, from the suggested ones</td><td>20 a day, suggested or your own</td></tr>
@@ -49,8 +95,11 @@
 <tr><th scope="row">Character updates in your own books</th><td>None</td><td>15 for each book</td></tr>
 </tbody>
 </table>
-<p class="fine">AI features need an account, which is free. Pro limits are the same for weekly, monthly and yearly. Days and months follow UTC, so monthly limits start again on the first of the month, not when a subscription renews. Opening something that was already made for you doesn’t count.</p>
+</div>
+<p class="fine">Prices are in US dollars. Google Play shows the price for your country before you buy. Subscriptions renew automatically until you cancel in Google Play.</p>
+<p class="fine">AI features need an account, which is free. Limits are the same for every Pro plan. Days and months follow UTC, so monthly limits start again on the first of the month, not when a subscription renews. Opening something that was already made for you doesn’t count.</p>
 </section>
+</main>
 <footer class="foot">
 <div class="wrap">
 <a href="terms/">Terms of Use</a>
