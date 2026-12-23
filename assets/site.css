@@ -82,7 +82,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; text-wrap: balance; ma
 .under p { margin: 0; max-width: 36rem; font: 400 1.125rem/1.6 var(--serif); }
 @media (min-width: 56rem) { .under { grid-template-columns: 1fr 1.35fr; } }
 
-.reading { padding-top: 6rem; }
+.screens { display: flex; gap: clamp(1.25rem, 5vw, 4.5rem); justify-content: center; padding-top: 5rem; }
+.screens figure { flex: 0 1 17rem; min-width: 0; margin: 0; }
+.screens img { display: block; width: 100%; height: auto; border-radius: 1.75rem; border: 1px solid var(--line); box-shadow: 0 8px 24px #13191126; }
+.screens figcaption { margin-top: 1rem; text-align: center; font: 500 1.125rem/1.4 var(--serif); }
+@media (max-width: 48rem) {
+  .screens { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1.5rem; }
+  .screens figure { flex: 0 0 min(15rem, 68vw); scroll-snap-align: center; }
+}
+
+.reading { padding-top: 4.5rem; }
 .reading dl { display: grid; gap: 2.25rem 3rem; margin: 0; }
 .reading dt { font: 500 1.625rem/1.25 var(--serif); letter-spacing: -0.01em; }
 .reading dd { margin: 0.5rem 0 0; max-width: 34rem; font: 400 1.125rem/1.6 var(--serif); }
